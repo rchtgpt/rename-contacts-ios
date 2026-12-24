@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+/ios/
+/android/
+.env*
+.DS_Store
+*.p8
+*.p12
+*.mobileprovision

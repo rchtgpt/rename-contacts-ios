@@ -1,0 +1,22 @@
+{
+  "name": "rename-contacts",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start --go --lan",
+    "check": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.mjs"
+  },
+  "dependencies": {
+    "expo": "58.1.1",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "5.11.1",
+    "@expo/vector-icons": "15.1.1",
+    "expo-font": "58.0.12",
+    "expo-status-bar": "58.0.5",
+    "@types/react": "19.3.3",
+    "typescript": "6.0.3"
+  }
+}

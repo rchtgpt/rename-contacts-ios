@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Rename Contacts",
+    "slug": "rename-contacts",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.rchtgpt.RenameContacts",
+      "infoPlist": {
+        "NSContactsUsageDescription": "Review name formatting on this device and save only the changes you choose."
+      }
+    }
+  }
+}
